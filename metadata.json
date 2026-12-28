@@ -1,0 +1,6 @@
+{
+  "name": "Australia Economic Virtual Field Trip",
+  "description": "Hành trình thực địa ảo khám phá kinh tế Ô-xtrây-li-a dành cho học sinh THPT với bản đồ GIS tương tác, 9 trạm khảo sát, phòng tư liệu số và trợ lí địa lí thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
